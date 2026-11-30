@@ -1,34 +1,33 @@
-# Weather Briefing — Chicago, Illinois, United States — Sunday, November 29, 2026 — 05:36 PM CST
+# Weather Briefing — Chicago, Illinois, United States — Sunday, November 29, 2026 — 11:34 PM CST
 
 ## 1. 🌡️ Current Conditions
 
-- Station Observation Time: **05:36 PM CST on Sunday, November 29, 2026** (local time)
-- Temperature & feels-like: 43.5°F, Partly cloudy, 84% humidity, 39°F dew point, wind 10.7 mph from the 340° direction with gusts up to 26.4 mph.
-- Precipitation today: 0.0 inches
+- Station Observation Time: **11:34 PM CST on Sunday, November 29, 2026** (local time)
+- Temperature & feels-like: 33.1°F, Partly cloudy, 81% humidity, Dew Point: 27.9°F, Wind: 9.2 mph from 319°, Gusts up to 25.3 mph. Precipitation today: 0.0 inches.
 
 ## 2. 🌬️ Air Quality & UV
 
-- European AQI: 35
-- PM2.5: 8.7 μg/m³
-- PM10: 8.9 μg/m³
+- European AQI: 17 (Good air quality)
+- PM2.5: 1.7 μg/m³
+- PM10: 1.7 μg/m³
 - UV Index: 0 (No sun protection advice needed)
 
 ## 3. 📅 7-Day Forecast Highlights
 
-| Date   | Condition     | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph) |
-| :----- | :------------ | :-------- | :------- | :---------- | :----------------- |
-| Nov 29 | Moderate Rain | 46.6      | 34.7     | 0.09        | 12.4 / 30          |
-| Nov 30 | Overcast      | 37.2      | 31.5     | 0.0         | 10.1 / 28          |
-| Dec 01 | Overcast      | 47.9      | 32.0     | 0.0         | 11.4 / 27.1        |
-| Dec 02 | Overcast      | 53.9      | 41.6     | 0.0         | 10.1 / 25.1        |
-| Dec 03 | Overcast      | 54.5      | 46.7     | 0.0         | 9.5 / 25.7         |
-| Dec 04 | Light Rain    | 52.6      | 45.0     | 0.52        | 12.8 / 32.7        |
-| Dec 05 | Light Drizzle | 52.6      | 41.9     | 0.03        | 13.5 / 19.9        |
+| Date   | Condition        | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph) |
+| :----- | :--------------- | :-------- | :------- | :---------- | :----------------- |
+| Nov 29 | Moderate drizzle | 46.6      | 32.5     | 0.09        | 25.7 / 26.6        |
+| Nov 30 | Overcast         | 38.9      | 31.8     | 0.00        | 26.6 / 23.0        |
+| Dec 01 | Overcast         | 45.6      | 32.1     | 0.00        | 26.2 / 23.3        |
+| Dec 02 | Overcast         | 53.6      | 41.6     | 0.00        | 28.0 / 28.0        |
+| Dec 03 | Overcast         | 53.8      | 47.8     | 0.00        | 28.6 / 28.6        |
+| Dec 04 | Light rain       | 54.2      | 47.2     | 0.386       | 32.9 / 32.9        |
+| Dec 05 | Light drizzle    | 47.5      | 43.5     | 0.01        | 21.7 / 21.7        |
 
-**Notable weather events:** Expect a slight chance of rain on the first day and a period of overcast conditions throughout the week. Highs are expected to reach the mid-50s Fahrenheit. Wind speeds will be moderate, with gusts reaching up to 32.7 mph on December 4th.
+**Notable weather events:** Expect a slight chance of rain on the first day and a period of overcast conditions through the middle of the week. Temperatures will fluctuate, with a notable high of 53.8°F forecasted on December 3rd. Wind speeds will be moderate to strong, peaking around 32.9 mph on December 4th.
 
 ## 4. 🚜 Practical Living Advice (Chicago, Illinois, United States — November 2026)
 
-- **Yard & garden advice:** Soil conditions should remain relatively moist due to the recent light rain. Be mindful of potential frost, especially overnight, as lows dip into the low 30s°F. Avoid heavy watering as precipitation is light.
-- **Travel & driving outlook:** Expect variable wind conditions throughout the week, with gusts potentially reaching 32 mph on December 4th. Be cautious when driving, especially on highways, due to potential wind gusts. No significant ice or fog is currently forecasted.
-- **Clothing recommendation for today:** Dress in layers. With a current temperature of 43.5°F and high humidity, a light jacket or sweater is recommended. Prepare for cooler temperatures as the night progresses.
+- **Yard & garden advice:** Given the cool temperatures and the slight chance of rain, be mindful of frost risk, especially overnight. Soil moisture should be maintained, but avoid heavy watering if rain is forecast.
+- **Travel & driving outlook:** Expect breezy conditions with wind gusts reaching up to 32.9 mph on some days. Drivers should be cautious, especially on highways, due to potential wind-related hazards. Roads may be damp due to recent precipitation.
+- **Clothing recommendation for today:** Dress in layers. Temperatures are cool, with a current feel of 33.1°F. Bring a jacket or sweater, as conditions may feel chilly, especially with the reported wind gusts.
