@@ -24,36 +24,39 @@ Fully model-agnostic: works seamlessly with any configured model provider (inclu
 <details open>
 <summary><strong>📋 View Latest Weather Briefing (Dec 5, 2026)</strong></summary>
 
-# Weather Briefing — Chicago, Illinois, United States — Saturday, December 05, 2026 — 08:59 AM CST
+# Weather Briefing — Chicago, Illinois, United States — Saturday, December 05, 2026 — 05:41 PM CST
 
 ## 1. 🌡️ Current Conditions
 
-- Station Observation Time: **08:59 AM CST on Saturday, December 05, 2026** (local time)
-- Temperature & feels-like: 50.0°F, Overcast conditions, 100% humidity, Dew Point: 50.0°F, Wind: 5 mph from the South (19°), Gusts up to 11.4 mph. Precipitation today: 0.0 inches.
+- Station Observation Time: **05:41 PM CST on Saturday, December 05, 2026** (local time)
+- Temperature & feels-like: 49.9°F, Overcast conditions, 98% humidity, Dew Point: 49.3°F, Wind: 2.2 mph from the 141° direction with gusts up to 9.6 mph. Precipitation today: 0.0 inches.
 
 ## 2. 🌬️ Air Quality & UV
 
-- European AQI: 44 (Good), PM2.5: 20.4 μg/m³, PM10: 20.4 μg/m³, UV Index: 0.05 (Very low sun protection needed).
+- European AQI: 52
+- PM2.5: 26.1 μg/m³
+- PM10: 26.2 μg/m³
+- UV Index: 0 (No sun protection advice needed)
 
 ## 3. 📅 7-Day Forecast Highlights
 
-| Date   | Condition     | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph) |
-| :----- | :------------ | :-------- | :------- | :---------- | :----------------- |
-| Dec 5  | Light Drizzle | 55.4      | 49.3     | 0.051       | 9.7 / 21.3         |
-| Dec 6  | Moderate Rain | 50.9      | 40.9     | 1.126       | 17.3 / 39.1        |
-| Dec 7  | Light Drizzle | 43.4      | 35.1     | 0.028       | 16.2 / 36.9        |
-| Dec 8  | Overcast      | 46.8      | 38.4     | 0.0         | 9.2 / 19.5         |
-| Dec 9  | Overcast      | 47.3      | 37.3     | 0.0         | 9.8 / 23.7         |
-| Dec 10 | Moderate Rain | 42.8      | 38.4     | 0.142       | 13.3 / 24.6        |
-| Dec 11 | Overcast      | 45.0      | 34.7     | 0.0         | 15.0 / 39.8        |
+| Date   | Condition     | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph)  |
+| :----- | :------------ | :-------- | :------- | :---------- | :------------------ |
+| Dec 05 | Overcast      | 55.4      | 46.9     | 0.0         | Wind up to 21.3 mph |
+| Dec 06 | Moderate Rain | 50.0      | 37.8     | 0.63        | Wind up to 35.3 mph |
+| Dec 07 | Overcast      | 44.7      | 31.8     | 0.0         | Wind up to 34.2 mph |
+| Dec 08 | Overcast      | 47.0      | 38.1     | 0.0         | Wind up to 23.9 mph |
+| Dec 09 | Overcast      | 46.5      | 36.6     | 0.0         | Wind up to 23.5 mph |
+| Dec 10 | Moderate Rain | 41.0      | 35.9     | 0.1         | Wind up to 24.6 mph |
+| Dec 11 | Light Drizzle | 45.1      | 33.3     | 0.0         | Wind up to 38.3 mph |
 
-**Notable weather events:** Expect light drizzle on Saturday and a period of moderate rain on Tuesday (December 6th). Temperatures will drop into the mid-30s by the end of the week, with potential for higher wind gusts on the weekend.
+**Notable weather events:** Expect a period of rain starting on December 6th, with potential for light drizzle towards the end of the forecast period. Wind speeds are forecast to be quite strong, especially around December 11th.
 
 ## 4. 🚜 Practical Living Advice (Chicago, Illinois, United States — December 2026)
 
-- **Yard & garden advice:** Be prepared for potential frost, especially overnight, as lows dip into the mid-30s. Keep sensitive plants protected. Soil moisture should be monitored as the rain on Tuesday will provide some hydration.
-- **Travel & driving outlook:** Expect wet roads and slick conditions due to recent and ongoing light drizzle and moderate rain. High wind gusts are forecasted, so be cautious when driving, especially on highways.
-- **Clothing recommendation for today:** Dress in layers. Expect cool, damp conditions with temperatures hovering around 50°F. Waterproof outer layers are recommended for any outdoor activities.
+- **Yard & garden advice:** Given the cool temperatures and forecasted rain, be mindful of soil moisture. Avoid heavy watering if the rain continues. Frost risk is low for the immediate future, but keep an eye on overnight lows, as they dip into the low 30s.
+- **Travel & driving outlook:** Expect wet roads and potentially slick conditions due to the forecasted rain and strong winds. Drivers should exercise caution, especially on highways, due to high wind gusts.
+- **Clothing recommendation for today:** Dress in layers. The current temperature is mild, but the high humidity and overcast skies will make it feel cooler. Bring a waterproof jacket or umbrella for the incoming precipitation.
 
 </details>
 <!-- WEATHER_REPORT_END -->
