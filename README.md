@@ -22,41 +22,41 @@ Fully model-agnostic: works seamlessly with any configured model provider (inclu
 > 📦 **Raw Data Asset**: [`reports/weather-data.json`](reports/weather-data.json) · **Briefing Markdown**: [`reports/weather-update.md`](reports/weather-update.md)
 
 <details open>
-<summary><strong>📋 View Latest Weather Briefing (Dec 8, 2026)</strong></summary>
+<summary><strong>📋 View Latest Weather Briefing (Dec 9, 2026)</strong></summary>
 
-# Weather Briefing — Chicago, Illinois, United States — Tuesday, December 08, 2026 — 04:54 PM CST
+# Weather Briefing — Chicago, Illinois, United States — Wednesday, December 09, 2026 — 02:55 AM CST
 
 ## 1. 🌡️ Current Conditions
 
-- Station Observation Time: **04:54 PM CST on Tuesday, December 08, 2026** (local time)
-- Temperature & feels-like: 38.1°F / 31.5°F, Partly cloudy conditions. Humidity is 80%, with a dew point of 32.5°F. Wind is coming from the West-Southwest at 6.7 mph, with gusts up to 19.9 mph. There is no precipitation reported currently.
+- Station Observation Time: **02:55 AM CST on Wednesday, December 09, 2026** (local time)
+- Temperature & feels-like: 32.0°F / 25.2°F, Clear sky (0% cloud cover), 88% humidity, Dew Point: 28.7°F, Wind: 5.5 mph from the West (229°), with gusts up to 11.9 mph. There is no precipitation reported currently.
 
 ## 2. 🌬️ Air Quality & UV
 
-- European AQI: 42
-- Particulate Matter (PM2.5): 9.5 μg/m³
-- Particulate Matter (PM10): 10.3 μg/m³
+- European AQI: 48 (Moderate air quality)
+- PM2.5: 12.1 μg/m³
+- PM10: 12.6 μg/m³
 - UV Index: 0 (No sun protection advice needed)
 
 ## 3. 📅 7-Day Forecast Highlights
 
-| Date   | Condition        | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph)       |
-| :----- | :--------------- | :-------- | :------- | :---------- | :----------------------- |
-| Dec 08 | Partly cloudy    | 44.7      | 32.1     | 0.00        | Max gusts up to 27.1 mph |
-| Dec 09 | Overcast         | 44.7      | 31.8     | 0.00        | Max gusts up to 20.1 mph |
-| Dec 10 | Dense drizzle    | 40.9      | 34.2     | 0.14        | Max gusts up to 23.0 mph |
-| Dec 11 | Overcast         | 42.2      | 32.8     | 0.00        | Max gusts up to 21.9 mph |
-| Dec 12 | Moderate drizzle | 51.3      | 38.0     | 0.028       | Max gusts up to 36.7 mph |
-| Dec 13 | Slight rain      | 48.7      | 40.5     | 0.413       | Max gusts up to 30.4 mph |
-| Dec 14 | Heavy snow       | 40.5      | 32.6     | 0.886       | Max gusts up to 31.3 mph |
+| Date   | Condition     | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph)       |
+| :----- | :------------ | :-------- | :------- | :---------- | :----------------------- |
+| Dec 09 | Mainly clear  | 44.2      | 31.5     | 0.0         | Max gusts up to 19 mph   |
+| Dec 10 | Foggy         | 39.5      | 31.5     | 0.0         | Max gusts up to 27.5 mph |
+| Dec 11 | Partly cloudy | 43.5      | 33.6     | 0.0         | Max gusts up to 24.6 mph |
+| Dec 12 | Moderate rain | 52.6      | 39.3     | 0.1         | Max gusts up to 35.3 mph |
+| Dec 13 | Moderate rain | 48.5      | 33.7     | 0.2         | Max gusts up to 33.6 mph |
+| Dec 14 | Moderate rain | 38.8      | 32.6     | 0.17        | Max gusts up to 22.8 mph |
+| Dec 15 | Overcast      | 32.6      | 28.7     | 0.0         | Max gusts up to 21.3 mph |
 
-**Notable weather events:** Expect a significant increase in precipitation, including a period of moderate drizzle and a forecasted heavy snow event on December 14th. Wind gusts are expected to be strong, peaking on December 12th.
+**Notable weather events:** Expect a significant increase in precipitation, particularly rain, starting on December 12th and continuing through the 14th. High wind gusts are forecasted around December 12th.
 
 ## 4. 🚜 Practical Living Advice (Chicago, Illinois, United States — December 2026)
 
-- **Yard & garden advice:** Be prepared for potential frost, especially during the forecasted snow event. Ensure sensitive plants are protected. Soil moisture should be monitored as the drizzle may keep the ground damp.
-- **Travel & driving outlook:** Expect slick road conditions due to the forecasted heavy snow and potential freezing temperatures. Drive cautiously, watch for reduced visibility, and be prepared for strong wind gusts.
-- **Clothing recommendation for today:** Dress in layers. Given the current temperature around 38°F with high humidity, a jacket or sweater is recommended. Prepare for colder conditions and potential precipitation later in the week.
+- **Yard & garden advice:** Be prepared for wet conditions, especially after the rain expected mid-week. Soil may be saturated. Be mindful of potential frost, as overnight lows dip into the low 30s, so protect sensitive plants. Water conservation may be necessary depending on the rain pattern.
+- **Travel & driving outlook:** Expect slick road conditions due to recent and ongoing rain. High wind gusts are forecasted, which could impact driving, especially on exposed routes. Be cautious of potential fog on the foggy day (Dec 10th).
+- **Clothing recommendation for today:** Dress in layers. Temperatures are mild during the day but can feel chilly, especially in the early morning and evening. Bring a waterproof jacket and layers to prepare for the incoming rain.
 
 </details>
 <!-- WEATHER_REPORT_END -->
