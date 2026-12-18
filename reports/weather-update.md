@@ -1,31 +1,33 @@
-# Weather Briefing — Chicago, Illinois, United States — Thursday, December 17, 2026 — 09:30 PM CST
+# Weather Briefing — Chicago, Illinois, United States — Friday, December 18, 2026 — 05:51 AM CST
 
 ## 1. 🌡️ Current Conditions
 
-- Station Observation Time: **09:30 PM CST on Thursday, December 17, 2026** (local time)
-- Temperature & feels-like: 31.7°F, Partly cloudy, 89% humidity, 28.8°F dew point, wind speed 4.3 mph from the West (267°), with gusts up to 15.2 mph.
-- Precipitation today: 0.0 inches
+- Station Observation Time: **05:51 AM CST on Friday, December 18, 2026** (local time)
+- Temperature & feels-like: 31.7°F / 24.7°F, Partly cloudy. Humidity is 83%. Dew point is 27.1°F. Wind is coming from the West-Northwest at 5.9 mph, with gusts up to 17 mph. There is no precipitation reported currently.
 
 ## 2. 🌬️ Air Quality & UV
 
-- European AQI: 45 (Good), PM2.5: 4.9 μg/m³, PM10: 5.1 μg/m³.
-- UV Index: 0 (No sun protection advice needed).
+- European AQI: 35
+- Particulate Matter (PM2.5): 5.5 μg/m³
+- Particulate Matter (PM10): 5.7 μg/m³
+- UV Index: 0 (No sun protection advice needed)
 
 ## 3. 📅 7-Day Forecast Highlights
 
-| Date   | Condition  | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph) |
-| :----- | :--------- | :-------- | :------- | :---------- | :----------------- |
-| Dec 18 | Overcast   | 34.4      | 27.6     | 0.0 in      | 9.3 / 20.6         |
-| Dec 19 | Overcast   | 40.4      | 24.5     | 0.0 in      | 14.1 / 34.4        |
-| Dec 20 | Overcast   | 43.5      | 33.2     | 0.0 in      | 11.8 / 31.1        |
-| Dec 21 | Overcast   | 47.1      | 37.2     | 0.0 in      | 13.6 / 38.9        |
-| Dec 22 | Drizzle    | 54.1      | 47.0     | 0.016 in    | 15.2 / 40.5        |
-| Dec 23 | Heavy Rain | 56.2      | 41.9     | 0.63 in     | 14.7 / 33.6        |
+| Date   | Condition         | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph)       |
+| :----- | :---------------- | :-------- | :------- | :---------- | :----------------------- |
+| Dec 18 | Overcast          | 35.3      | 25.9     | 0.00        | Max gusts up to 19.7 mph |
+| Dec 19 | Overcast          | 41.2      | 23.8     | 0.00        | Max gusts up to 29.4 mph |
+| Dec 20 | Overcast          | 42.8      | 32.8     | 0.00        | Max gusts up to 30.0 mph |
+| Dec 21 | Overcast          | 45.7      | 37.0     | 0.00        | Max gusts up to 37.4 mph |
+| Dec 22 | Light Drizzle     | 52.7      | 45.7     | 0.028       | Max gusts up to 40.9 mph |
+| Dec 23 | Moderate Snowfall | 53.5      | 32.3     | 0.236       | Max gusts up to 33.1 mph |
+| Dec 24 | Overcast          | 32.9      | 28.3     | 0.00        | Max gusts up to 21.3 mph |
 
-**Notable weather events:** Expect a significant temperature drop overnight, with potential for light precipitation starting on December 22nd. The forecast shows a trend towards colder temperatures and increased chances of rain towards the end of the week.
+**Notable weather events:** Expect increasing cloud cover through the middle of the week. There is a chance of light rain on December 22nd and a possibility of light to moderate snowfall on December 23rd. Wind speeds and gusts are forecast to be strong, peaking around December 21st.
 
 ## 4. 🚜 Practical Living Advice (Chicago, Illinois, United States — December 2026)
 
-- **Yard & garden advice:** Be prepared for freezing temperatures, especially overnight lows dipping into the mid-20s. Ensure sensitive plants are protected from frost. Soil moisture should be monitored as the forecast indicates a chance of rain later in the week.
-- **Travel & driving outlook:** Wind speeds are expected to be moderate to high, with gusts reaching up to 40.5 mph on the weekend. Drivers should exercise caution, especially on highways, due to potential high winds. Be mindful of slick conditions if precipitation occurs.
-- **Clothing recommendation for today:** Dress in layers. Given the current temperature around 31.7°F and high humidity, a jacket or sweater is recommended. Prepare for colder conditions as the forecast shows highs climbing into the 40s and lows dipping into the 20s.
+- **Yard & garden advice:** Be prepared for potential frost, especially overnight, given the low temperatures forecasted, particularly on the weekend. Keep sensitive plants protected. Soil moisture should be monitored as light precipitation is possible mid-week.
+- **Travel & driving outlook:** Expect windy conditions throughout the week, with potential for strong gusts, especially toward the end of the forecast period. Drivers should exercise caution on highways due to high wind potential. Roads may be slick due to light precipitation.
+- **Clothing recommendation for today:** Dress in layers. Temperatures will feel cool, with highs reaching into the mid-40s, but expect chilly mornings and evenings. Bring a waterproof jacket and warm layers for the forecasted light drizzle and potential snow.
