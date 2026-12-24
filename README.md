@@ -24,36 +24,37 @@ Fully model-agnostic: works seamlessly with any configured model provider (inclu
 <details open>
 <summary><strong>📋 View Latest Weather Briefing (Dec 23, 2026)</strong></summary>
 
-# Weather Briefing — Chicago, Illinois, United States — Wednesday, December 23, 2026 — 04:28 PM CST
+# Weather Briefing — Chicago, Illinois, United States — Wednesday, December 23, 2026 — 10:26 PM CST
 
 ## 1. 🌡️ Current Conditions
 
-- Station Observation Time: **04:28 PM CST on Wednesday, December 23, 2026** (local time)
-- Temperature & feels-like: 55.1°F, Overcast conditions, 90% humidity, Dew Point: 52.2°F, Wind: 13.2 mph from 175°, Precipitation today: 0.012 inches
+- Station Observation Time: **10:26 PM CST on Wednesday, December 23, 2026** (local time)
+- Temperature & feels-like: 79.8°F, Overcast, 87% Humidity, Dew Point 25.4°F, Wind 17.9 mph from 239°, Gusts up to 32 mph. No precipitation is currently reported.
 
 ## 2. 🌬️ Air Quality & UV
 
-- European AQI: 43, PM2.5: 3.9 μg/m³, PM10: 4 μg/m³, UV Index: 0 (No sun protection needed)
+- European AQI: 33 (Good), PM2.5: 2.3 μg/m³, PM10: 2.4 μg/m³, UV Index: 0.
+- Sun Protection Advice: No significant UV index detected.
 
 ## 3. 📅 7-Day Forecast Highlights
 
 | Date   | Condition     | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph) |
 | :----- | :------------ | :-------- | :------- | :---------- | :----------------- |
-| Dec 23 | Light Rain    | 56.3      | 30.1     | 0.398       | 38.7 / 38.5        |
-| Dec 24 | Moderate Snow | 30.1      | 19.1     | 0.073       | 38.5 / 42.1        |
-| Dec 25 | Overcast      | 37.9      | 18.7     | 0.0         | 42.1 / 41.8        |
-| Dec 26 | Overcast      | 41.7      | 35.9     | 0.0         | 41.8 / 37.6        |
-| Dec 27 | Overcast      | 40.1      | 33.1     | 0.0         | 18.1 / 37.4        |
-| Dec 28 | Overcast      | 39.6      | 33.5     | 0.0         | 8.9 / 37.1         |
-| Dec 29 | Heavy Snow    | 37.0      | 32.1     | 0.138       | 13.1 / 38.5        |
+| Dec 23 | Snow Showers  | 56.4      | 27.7     | 0.165       | 38.7 / 38.9        |
+| Dec 24 | Snow Showers  | 28.3      | 17.9     | 0.016       | 38.9 / 42.3        |
+| Dec 25 | Overcast      | 36.9      | 16.7     | 0.0         | 36.0 / 41.6        |
+| Dec 26 | Light Drizzle | 41.4      | 34.5     | 0.008       | 36.7 / 41.6        |
+| Dec 27 | Overcast      | 39.1      | 32.3     | 0.0         | 9.3 / 19.2         |
+| Dec 28 | Overcast      | 39.5      | 33.4     | 0.0         | 5.8 / 9.8          |
+| Dec 29 | Overcast      | 39.7      | 35.0     | 0.0         | 12.2 / 17.0        |
 
-**Notable weather events:** Expect light rain initially, followed by a significant snowfall on December 24th and another period of snow on December 29th. Wind gusts are expected to be strong, particularly around the start of the forecast period.
+- Notable weather events: Expect significant snowfall, particularly through the night of December 24th, with high wind gusts forecasted on several days.
 
 ## 4. 🚜 Practical Living Advice (Chicago, Illinois, United States — December 2026)
 
-- **Yard & garden advice:** Be prepared for freezing temperatures, especially overnight. Soil may be frozen, so avoid heavy watering. Protect sensitive plants from frost, especially during the forecasted snow events.
-- **Travel & driving outlook:** Expect slippery road conditions due to recent and forecasted snow. High wind gusts are noted, which could impact driving visibility and create hazardous conditions. Be cautious when driving, especially on highways.
-- **Clothing recommendation for today:** Dress in layers. Given the current temperature around 55°F and high humidity, dress warmly. Prepare for colder conditions as the forecast shows significant drops into the 30s and low 20s Fahrenheit, especially overnight. Waterproof and windproof outer layers are recommended for travel.
+- **Yard & garden advice**: Be prepared for potential frost and wet conditions, especially overnight. Soil may be damp due to recent precipitation. Protect sensitive plants from freezing temperatures.
+- **Travel & driving outlook**: High wind gusts are forecasted, which may impact driving conditions, especially on highways. Be cautious of potential slick roads due to recent snow/drizzle.
+- **Clothing recommendation for today**: Dress in layers. Expect cold temperatures with significant wind chill. Waterproof and insulated outer layers are highly recommended.
 
 </details>
 <!-- WEATHER_REPORT_END -->
