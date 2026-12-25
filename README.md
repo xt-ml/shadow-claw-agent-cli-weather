@@ -24,40 +24,39 @@ Fully model-agnostic: works seamlessly with any configured model provider (inclu
 <details open>
 <summary><strong>📋 View Latest Weather Briefing (Dec 25, 2026)</strong></summary>
 
-# Weather Briefing — Chicago, Illinois, United States — Friday, December 25, 2026 — 06:55 AM CST
+# Weather Briefing — Chicago, Illinois, United States — Friday, December 25, 2026 — 04:22 PM CST
 
 ## 1. 🌡️ Current Conditions
 
-- Station Observation Time: **06:55 AM CST on Friday, December 25, 2026** (local time)
-- Temperature & feels-like: 20.0°F, Clear sky, 68% humidity, 11.1°F dew point, wind 13.8 mph from the West, 34.9 mph gusts
-- Precipitation today: 0.0 inches
+- Station Observation Time: **04:22 PM CST on Friday, December 25, 2026** (local time)
+- Temperature & feels-like: 31.3°F / 22.2°F, Mainly clear conditions. Humidity is 66%, with a dew point of 21.3°F. Wind is blowing from 221° (South-West) at 9.3 mph, with gusts up to 24.8 mph. There is no precipitation reported currently.
 
 ## 2. 🌬️ Air Quality & UV
 
-- European AQI: 31
-- PM2.5: 10.6 μg/m³
-- PM10: 13.4 μg/m³
-- UV Index: 0 (No sun protection advice needed)
+- European AQI: 41
+- Particulate Matter (PM2.5): 14 μg/m³
+- Particulate Matter (PM10): 17.4 μg/m³
+- UV Index: 0.05 (Very low risk; sun protection is not advised for this low index.)
 
 ## 3. 📅 7-Day Forecast Highlights
 
 | Date   | Condition     | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph) |
 | :----- | :------------ | :-------- | :------- | :---------- | :----------------- |
-| Dec 25 | Overcast      | 34.7      | 20.0     | 0.0         | Max 35.6 / 35.1    |
-| Dec 26 | Moderate Rain | 42.2      | 32.2     | 0.04        | Max 24.4 / 24.4    |
-| Dec 27 | Moderate Rain | 42.3      | 36.5     | 0.03        | Max 19.5 / 12.0    |
-| Dec 28 | Overcast      | 40.3      | 34.3     | 0.0         | Max 4.3 / 3.9      |
-| Dec 29 | Overcast      | 42.1      | 35.4     | 0.0         | Max 6.5 / 5.1      |
-| Dec 30 | Overcast      | 41.8      | 33.5     | 0.0         | Max 21.9 / 7.8     |
-| Dec 31 | Overcast      | 45.0      | 37.1     | 0.0         | Max 18.6 / 6.3     |
+| Dec 25 | Overcast      | 34.3      | 19.5     | 0.00        | Max 35.6 mph       |
+| Dec 26 | Moderate Rain | 41.4      | 33.4     | 0.13        | Max 25.9 mph       |
+| Dec 27 | Light Drizzle | 43.2      | 35.6     | 0.08        | Max 22.1 mph       |
+| Dec 28 | Overcast      | 41.8      | 33.9     | 0.00        | Max 7.2 mph        |
+| Dec 29 | Overcast      | 42.2      | 35.9     | 0.00        | Max 3.6 mph        |
+| Dec 30 | Overcast      | 42.4      | 33.6     | 0.00        | Max 15.4 mph       |
+| Dec 31 | Light Drizzle | 40.7      | 37.7     | 0.008       | Max 14.1 mph       |
 
-- **Notable weather events**: Expect a chance of light rain through the weekend, with the highest chance of precipitation forecasted for December 26th and 27th. Temperatures will fluctuate, with highs reaching into the mid-40s. Wind speeds will be moderate, peaking around 35 mph on the first day.
+**Notable weather events:** Expect light to moderate rain showers throughout the forecast period, particularly on December 26th and December 27th. Temperatures will fluctuate, with highs reaching the mid-40s and lows dipping into the mid-30s. Wind speeds will be moderate, peaking around 25-28 mph on the first day.
 
 ## 4. 🚜 Practical Living Advice (Chicago, Illinois, United States — December 2026)
 
-- **Yard & garden advice**: Given the cool temperatures and the forecast for light rain, be mindful of soil moisture. Avoid heavy watering, as the forecast suggests precipitation is light. Frost risk is low, but keep an eye on overnight lows, especially when temperatures dip near freezing.
-- **Travel & driving outlook**: Be prepared for wet roads, particularly on December 26th and 27th, due to forecasted rain. Wind gusts could be significant on the first day, so exercise caution when driving, especially on highways.
-- **Clothing recommendation for today**: Dress in layers. With a current temperature of 20°F and a dew point of 11.1°F, it will feel quite chilly. A warm coat, gloves, and waterproof outer layers are recommended for the morning.
+- **Yard & garden advice:** Be prepared for damp conditions due to the forecasted light rain. Soil moisture should be monitored, but heavy watering is not necessary. Frost risk is low given the daytime temperatures, but be mindful of overnight lows dipping into the mid-30s.
+- **Travel & driving outlook:** Expect slick roads due to recent and ongoing light precipitation. Be cautious of potential wind gusts, especially on the first day. Visibility may be slightly reduced during rain events.
+- **Clothing recommendation for today:** Dress in layers. Temperatures will feel cool, especially in the evening, with highs in the low to mid-40s. Waterproof outer layers are recommended due to the chance of drizzle.
 
 </details>
 <!-- WEATHER_REPORT_END -->
