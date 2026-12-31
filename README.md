@@ -22,38 +22,39 @@ Fully model-agnostic: works seamlessly with any configured model provider (inclu
 > 📦 **Raw Data Asset**: [`reports/weather-data.json`](reports/weather-data.json) · **Briefing Markdown**: [`reports/weather-update.md`](reports/weather-update.md)
 
 <details open>
-<summary><strong>📋 View Latest Weather Briefing (Dec 30, 2026)</strong></summary>
+<summary><strong>📋 View Latest Weather Briefing (Dec 31, 2026)</strong></summary>
 
-# Weather Briefing — Chicago, Illinois, United States — Wednesday, December 30, 2026 — 10:39 PM CST
+# Weather Briefing — Chicago, Illinois, United States — Thursday, December 31, 2026 — 07:45 AM CST
 
 ## 1. 🌡️ Current Conditions
 
-- Station Observation Time: **10:39 PM CST on Wednesday, December 30, 2026** (local time)
-- Temperature & feels-like: 31.0°F, Partly cloudy, 94% humidity, Dew Point: 29.4°F, Wind: 1.4 mph from 295°, Gusts up to 2.5 mph. No precipitation reported.
+- Station Observation Time: **07:45 AM CST on Thursday, December 31, 2026** (local time)
+- Temperature & feels-like: 30.3°F / 22.3°F, Overcast conditions, 88% humidity, Dew Point: 27.2°F, Wind: 8.3 mph from 186°, Gusts up to 21.3 mph. Precipitation today: 0.0 inches.
 
 ## 2. 🌬️ Air Quality & UV
 
-- European AQI: 64 (Moderate), PM2.5: 28.9 μg/m³, PM10: 31.2 μg/m³. UV Index: 0 (No sun protection advice needed).
+- European AQI: 48 (Good), PM2.5: 18.7 μg/m³, PM10: 19.4 μg/m³, UV Index: 0.
+- Sun Protection Advice: No significant UV index detected.
 
 ## 3. 📅 7-Day Forecast Highlights
 
-| Date   | Condition     | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph)  |
-| :----- | :------------ | :-------- | :------- | :---------- | :------------------ |
-| Dec 30 | Overcast      | 40.5      | 29.7     | 0.00        | Wind up to 13.9 mph |
-| Dec 31 | Overcast      | 41.6      | 26.8     | 0.00        | Wind up to 20.8 mph |
-| Jan 01 | Overcast      | 44.8      | 31.8     | 0.00        | Wind up to 15.9 mph |
-| Jan 02 | Overcast      | 40.6      | 36.8     | 0.00        | Wind up to 23.7 mph |
-| Jan 03 | Overcast      | 42.3      | 34.9     | 0.00        | Wind up to 35.8 mph |
-| Jan 04 | Light Drizzle | 45.2      | 37.9     | 0.23        | Wind up to 35.3 mph |
-| Jan 05 | Light Drizzle | 47.0      | 45.0     | 0.25        | Wind up to 23.9 mph |
+| Date         | Condition     | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph)     |
+| :----------- | :------------ | :-------- | :------- | :---------- | :--------------------- |
+| Dec 31, 2026 | Overcast      | 40.8°F    | 28.6°F   | 0.0         | Wind 11.2 / Gusts 22.4 |
+| Jan 01, 2027 | Overcast      | 42.3°F    | 31.5°F   | 0.0         | Wind 10.3 / Gusts 21.9 |
+| Jan 02, 2027 | Overcast      | 40.9°F    | 35.9°F   | 0.0         | Wind 11.7 / Gusts 24.2 |
+| Jan 03, 2027 | Overcast      | 43.6°F    | 35.0°F   | 0.0         | Wind 13.7 / Gusts 35.1 |
+| Jan 04, 2027 | Heavy Snow    | 48.8°F    | 38.9°F   | 0.173       | Wind 15.0 / Gusts 38.3 |
+| Jan 05, 2027 | Light Drizzle | 51.0°F    | 43.8°F   | 0.02        | Wind 13.0 / Gusts 28.4 |
+| Jan 06, 2027 | Overcast      | 51.4°F    | 43.6°F   | 0.0         | Wind 13.3 / Gusts 32.0 |
 
-**Notable weather events:** Expect overcast conditions throughout the period. Light drizzle is forecasted for January 4th and 5th. Wind speeds are expected to increase significantly, peaking around January 3rd.
+- Notable weather events: Expect overcast conditions throughout the first half of the week. A significant chance of light precipitation (rain/drizzle) is noted on January 5th. The forecast indicates a potential for heavy snow on January 4th, with high wind gusts expected that day.
 
 ## 4. 🚜 Practical Living Advice (Chicago, Illinois, United States — December 2026)
 
-- **Yard & garden advice:** Temperatures are hovering in the low to mid-30s, with overnight lows dipping into the mid-20s. Be prepared for potential frost, especially in shaded areas. Avoid heavy watering as precipitation is minimal.
-- **Travel & driving outlook:** High wind gusts are forecasted, especially around January 3rd, which could lead to rough driving conditions. Be cautious of potential ice formation given the fluctuating temperatures.
-- **Clothing recommendation for today:** Dress in layers. Given the current temperature of 31°F and high humidity, a jacket or sweater is recommended. Prepare for colder conditions overnight, as lows will drop into the mid-20s.
+- **Yard & garden advice**: Given the temperatures hovering near freezing and the forecast for snow, be prepared for frost. Protect sensitive plants and ensure any exposed soil is protected from freezing temperatures. No watering is recommended due to potential snow cover.
+- **Travel & driving outlook**: Expect slick road conditions due to potential freezing and light precipitation. High wind gusts are forecasted for mid-week, which may impact driving conditions, especially on exposed roadways. Maintain caution when driving.
+- **Clothing recommendation for today**: Dress in layers. Since the current temperature is cool (30.3°F) with high humidity, wear insulating layers. Be prepared for colder conditions as the week progresses, especially with forecasted snow and wind gusts.
 
 </details>
 <!-- WEATHER_REPORT_END -->
