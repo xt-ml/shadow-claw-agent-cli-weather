@@ -22,39 +22,45 @@ Fully model-agnostic: works seamlessly with any configured model provider (inclu
 > 📦 **Raw Data Asset**: [`reports/weather-data.json`](reports/weather-data.json) · **Briefing Markdown**: [`reports/weather-update.md`](reports/weather-update.md)
 
 <details open>
-<summary><strong>📋 View Latest Weather Briefing (Dec 31, 2026)</strong></summary>
+<summary><strong>📋 View Latest Weather Briefing (Jan 1, 2027)</strong></summary>
 
-# Weather Briefing — Chicago, Illinois, United States — Thursday, December 31, 2026 — 05:01 PM CST
+# Weather Briefing — Chicago, Illinois, United States — Friday, January 01, 2027 — 08:18 AM CST
 
 ## 1. 🌡️ Current Conditions
 
-- Station Observation Time: **05:01 PM CST on Thursday, December 31, 2026** (local time)
-- Temperature & feels-like: 35.7°F, Partly cloudy, Humidity: 73%, Dew Point: 27.9°F, Wind: 7.7 mph from 169°, Gusts up to 20.8 mph. Precipitation today: 0.0 inches.
+- Station Observation Time: **08:18 AM CST on Friday, January 01, 2027** (local time)
+- Temperature & feels-like: 36.2°F / Apparent Temperature: 31.2°F, Partly cloudy conditions.
+- Humidity: 86%
+- Dew Point: 32.4°F
+- Wind: 2.8 mph from the 338° direction, with gusts up to 6.5 mph.
+- Precipitation today: 0.0 inches.
 
 ## 2. 🌬️ Air Quality & UV
 
-- European AQI: 48, PM2.5: 16.5 μg/m³, PM10: 17.4 μg/m³, UV Index: 0.
-- Sun Protection Advice: No significant UV index detected.
+- European AQI: 50
+- Particulate Matter (PM2.5): 32.6 μg/m³
+- Particulate Matter (PM10): 32.8 μg/m³
+- UV Index: 0.1 (Very low risk; sun protection is not typically advised for such low indices.)
 
 ## 3. 📅 7-Day Forecast Highlights
 
-| Date         | Condition           | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph)  |
-| :----------- | :------------------ | :-------- | :------- | :---------- | :------------------ |
-| Dec 31, 2026 | Overcast            | 43.3      | 28.6     | 0.0         | Wind up to 27.5 mph |
-| Jan 01, 2027 | Overcast            | 41.7      | 33.4     | 0.0         | Wind up to 22.6 mph |
-| Jan 02, 2027 | Overcast            | 41.0      | 32.4     | 0.0         | Wind up to 25.3 mph |
-| Jan 03, 2027 | Overcast            | 43.1      | 35.5     | 0.0         | Wind up to 35.1 mph |
-| Jan 04, 2027 | Slight rain showers | 49.1      | 40.4     | 0.11        | Wind up to 38.7 mph |
-| Jan 05, 2027 | Light drizzle       | 50.2      | 45.3     | 0.004       | Wind up to 29.5 mph |
-| Jan 06, 2027 | Overcast            | 52.2      | 44.2     | 0.0         | Wind up to 30.2 mph |
+| Date  | Condition     | High (°F) | Low (°F) | Precip (in) | Wind / Gusts (mph)        |
+| :---- | :------------ | :-------- | :------- | :---------- | :------------------------ |
+| Jan 1 | Foggy         | 41.8      | 35.0     | 0.0         | Wind up to 22.8 mph gusts |
+| Jan 2 | Overcast      | 38.3      | 33.7     | 0.0         | Wind up to 24.4 mph gusts |
+| Jan 3 | Overcast      | 42.9      | 32.6     | 0.028       | Wind up to 37.1 mph gusts |
+| Jan 4 | Light Drizzle | 45.9      | 39.0     | 0.028       | Wind up to 39.1 mph gusts |
+| Jan 5 | Light Drizzle | 45.4      | 44.0     | 0.004       | Wind up to 27.3 mph gusts |
+| Jan 6 | Light Drizzle | 47.2      | 43.7     | 0.071       | Wind up to 23.3 mph gusts |
+| Jan 7 | Overcast      | 51.4      | 43.0     | 0.0         | Wind up to 27.7 mph gusts |
 
-- Notable weather events: Expect increasing chances of precipitation, including light rain showers around January 4th, with potential for higher wind gusts towards the end of the week. Temperatures will fluctuate, with highs reaching into the 50s°F.
+**Notable weather events:** Expect a mix of overcast conditions throughout the week, with a slight chance of light drizzle on Thursday and Friday. Wind speeds are forecast to be quite strong, with gusts reaching up to 39.1 mph on Thursday.
 
-## 4. 🚜 Practical Living Advice (Chicago, Illinois, United States — December 2026)
+## 4. 🚜 Practical Living Advice (Chicago, Illinois, United States — January 2027)
 
-- **Yard & garden advice**: Given the cool temperatures and the forecast for light precipitation, be mindful of frost risk, especially overnight. Soil moisture should be monitored, as the light rain could provide some moisture, but avoid overwatering.
-- **Travel & driving outlook**: Expect breezy to windy conditions throughout the week, with wind gusts potentially reaching 38.7 mph on January 4th. Drivers should be cautious on highways due to potential wind-related hazards.
-- **Clothing recommendation for today**: Dress in layers. With current temperatures around 35.7°F and a dew point of 27.9°F, it will feel quite chilly. A medium-weight jacket or sweater is recommended, especially when outdoors, as wind chill will make it feel colder.
+- **Yard & garden advice:** Given the freezing temperatures and the forecast for light precipitation, be mindful of frost risk, especially overnight. Avoid watering unless necessary, as the soil may be frozen. Protect sensitive plants from potential frost.
+- **Travel & driving outlook:** Be cautious of high wind gusts, particularly on Thursday, which could lead to slippery road conditions. Visibility may be reduced due to fog and drizzle. Check local road conditions before traveling.
+- **Clothing recommendation for today:** Dress in layers. Temperatures are cool, and the apparent temperature is significantly lower than the air temperature, suggesting a chilly feeling. Waterproof outer layers are recommended due to the possibility of light precipitation.
 
 </details>
 <!-- WEATHER_REPORT_END -->
